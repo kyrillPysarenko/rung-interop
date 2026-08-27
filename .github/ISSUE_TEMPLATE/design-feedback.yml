@@ -1,0 +1,39 @@
+name: Design feedback
+description: Review an interoperability boundary, assumption or conformance scenario
+title: "[Design] "
+labels:
+  - design
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for reviewing the proposal before implementation begins.
+  - type: input
+    id: perspective
+    attributes:
+      label: Project or specification perspective
+      description: Which implementation, community or specification are you reviewing from?
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: Concern or recommendation
+      description: Which assumption or boundary should change, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Concrete scenario or source
+      description: Link a public source or describe a testable lifecycle case where possible.
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Architectural impact
+      options:
+        - Blocks the proposed architecture
+        - Requires a profile or adapter change
+        - Adds a conformance scenario
+        - Documentation only
+    validations:
+      required: true
